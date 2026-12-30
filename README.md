@@ -118,7 +118,7 @@ Country and location-specific reference data for markets, land records, and grow
 - [massachusetts-frost-dates-zones](https://github.com/sackio/massachusetts-frost-dates-zones) - CC BY 4.0 CSV datasets of Massachusetts frost dates from NOAA normals and USDA hardiness zones for towns and villages.
 - [US Farmers Market Statistics](https://harvestlymarkets.com/farmers-market-statistics/) - USDA-derived state-by-state farmers market counts and SNAP/EBT and organic-vendor statistics, with CC BY 4.0 CSV/JSON downloads.
 - [USDA Market Prices](https://juantorresmi.github.io/usda-market-prices/) - Daily USDA boxed beef, pork and fed cattle prices by cut and region, with history since 2020 and free CSV downloads, in English and Spanish.
-- [US Extension Soil Lab Fees & Home Environmental Testing Dataset (2027)](https://github.com/founden-bot/us-home-environmental-testing-data) - CC BY 4.0 CSV/JSON dataset of 32 US state land-grant university soil lab fees (median $16, free states and 6 free counties, lead-included flags), plus 51-state private well-water and radon testing programs ([Zenodo DOI](https://doi.org/10.5281/zenodo.25801376), [Labweave Soil Cost Guide](https://labweave.co/blog/soil-test-cost)).
+- [US extension soil testing fees](https://github.com/founden-bot/us-home-environmental-testing-data) - CSV and JSON covering the price of a soil test, local fee waivers and whether lead testing is included at university labs across 32 states. The dataset also covers private well and radon testing programs in all 50 states and DC. [Archive](https://doi.org/10.5281/zenodo.25801376) and [soil testing guide](https://labweave.co/blog/soil-test-cost).
 
 ## Data Standardization, Interoperability and APIs
 
